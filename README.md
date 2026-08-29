@@ -33,6 +33,9 @@ The app connects to an internal web service to retrieve and manage business data
 6. Run the application:
 
    flutter run -d windows
+   
    or
+   
    flutter run -d chrome
+   
 
