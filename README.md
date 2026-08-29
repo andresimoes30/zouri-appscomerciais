@@ -15,21 +15,22 @@ The app connects to an internal web service to retrieve and manage business data
 1. Clone the repository:
 
    git clone https://github.com/andresimoes30/zouri-appscomerciais.git
+   
    cd zouri-appscomerciais
 
-2. Check that Flutter is installed correctly:
+3. Check that Flutter is installed correctly:
 
    flutter doctor
 
-3. Download the project dependencies:
+4. Download the project dependencies:
 
    flutter pub get
 
-4. List the available devices:
+5. List the available devices:
 
    flutter devices
 
-5. Run the application:
+6. Run the application:
 
    flutter run -d windows
    or
