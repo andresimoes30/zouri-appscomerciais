@@ -1,16 +1,37 @@
-# zouri_appscomerciais
+Zouri is a cross-platform Flutter application designed to support commercial sales operations. It allows sales representatives to authenticate, manage client information, browse a product catalogue, create and track orders, monitor customer debts and financial status, and handle customer complaints.
+The app connects to an internal web service to retrieve and manage business data. It also includes shopping-cart functionality, local data storage, network-connectivity checks, Portuguese and English language support, and targets Android, iOS, Windows, macOS, Linux, and the web.
 
-A new Flutter project.
 
-## Getting Started
+## Running the App
 
-This project is a starting point for a Flutter application.
+### Requirements
 
-A few resources to get you started if this is your first Flutter project:
+- [Flutter SDK](https://docs.flutter.dev/get-started/install)
+- VS Code with the Flutter and Dart extensions, or Android Studio
+- A Windows computer, Android emulator, or physical Android device
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Start the project
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository:
+
+   git clone https://github.com/andresimoes30/zouri-appscomerciais.git
+   cd zouri-appscomerciais
+
+2. Check that Flutter is installed correctly:
+
+   flutter doctor
+
+3. Download the project dependencies:
+
+   flutter pub get
+
+4. List the available devices:
+
+   flutter devices
+
+5. Run the application:
+
+   flutter run -d windows
+   or
+   flutter run -d chrome
+
